@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_account.css' ) }}">
+{% endblock %}
+
+{% block content %}
+<div class="main_container">
+    <div class="account">
+        <h1>Sua conta, {{ name }}</h1>
+        <form method="post">
+            Editar nome: <br><input type="text" name="nameForm" class="form"><br>
+            Editar senha: <br><input type="text" name="passForm" class="form"><br>
+            <button type="submit" class="button">Alterar</button>
+        </form>
+        <a href="/logout">Sair da conta</a>
+    </div>
+</div>
+{% endblock %}

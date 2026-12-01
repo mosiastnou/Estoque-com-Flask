@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_begin_base.css' ) }}">
+</head>
+<body>
+    <div>
+        <h1>Entrar</h1>
+        <form method="post">
+            Nome: <br><input type="text" name="nameForm"><br>
+            Senha: <br><input type="text" name="passForm"><br>
+            <button type="submit" class="button">Entrar</button>
+        </form>
+    </div>
+</body>
+</html>

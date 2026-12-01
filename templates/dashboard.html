@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block head %}
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="main_container">
+        {% if stack_name %}
+            <h1 class='title'>{{ stack_name.name }}</h1>
+        {% else %}
+            <h1 class="title">Sem estoque</h1>
+        {% endif %}
+
+        <button class='button'><a href="/newproduct">Adicionar produto</a></button>
+        <div class="table">
+            <p>ID da tabela: {{ stack_id }}</p>
+            <p>Codigo da tabela: {{ stack_name.code }}</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome do produto</th>
+                        <th>Preço da unidade</th>
+                        <th>Quantidade</th>
+                        <th>Id do produto</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for i in actual_list %}
+                        <tr>
+                            <form method="post">
+                                <td><input type="text" name="nameForm" value="{{ i.name }}" class="inp"></td>
+                                <td><input type="number" name="priceForm" value="{{ i.price }}" class="inp"></td>
+                                <td><input type="text" name="amountForm" value="{{ i.amount }}" class="inp"></td>
+                                <td><input type="hidden" name="Nameles" value="{{ i.id }}">{{ i.id }}</td>
+                                <td><button class="button_alt" type="submit"><i class="bi bi-pencil-fill"></i></button></td>
+                            </form>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}

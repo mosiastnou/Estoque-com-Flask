@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_newstack.css' ) }}">
+{% endblock %}
+
+{% block content %}
+    <div class="main_container">
+        <div class="newstack">
+        <h1>Novo Estoque</h1>
+        <form method="post">
+            Nome do Estoque: <br><input type="text" name="nameForm"><br>
+            Crie um codigo codigo: <br><input type="text" name="codeForm"><br>
+            <button type="submit" class="button">Enviar</button>
+        </form>
+        </div>
+    </div>
+{% endblock %}

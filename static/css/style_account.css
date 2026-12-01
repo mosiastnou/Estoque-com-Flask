@@ -1,0 +1,25 @@
+.main_container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button {
+    margin-top: 5px;
+    padding: 4px;
+
+    border-radius: 5px;
+    border-style: none;
+    background-color: rgb(0, 170, 0);
+    color: white;
+
+    width: 100%;
+}
+.button:hover {
+    cursor: pointer;
+}
+
+.form  {
+    width: 100%;
+}

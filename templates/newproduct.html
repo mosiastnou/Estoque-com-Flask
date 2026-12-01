@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_newproduct.css' ) }}">
+{% endblock %}
+{% block content %}
+    <div class="main_container">
+        <form method="post" class="form">
+            Nome do Produto: <br><input type="text" name="nameForm" placeholder="Hamburguer" class="form_"><br>
+            Preço: <br><input type="text" name="priceForm" placeholder="20" class="form_"><br>
+            Quantidade: <br><input type="text" name="amountForm" placeholder="50" class="form_"><br>
+            <input type="submit" class="button">
+        </form>
+    </div>
+{% endblock %}

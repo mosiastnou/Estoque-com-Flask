@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_begin_base.css' ) }}">
+</head>
+<body>
+    <div>
+        <h1>Cadastrar</h1>
+        <form method="post">
+            Nome: <br><input type="text" name="nameForm"><br>
+            Senha: <br><input type="text" name="passForm"><br>
+            Código: <br><input type="text" name="codeForm">
+            <button type="submit" class="button">Cadastrar</button>
+        </form>
+    </div>
+</body>
+</html>
